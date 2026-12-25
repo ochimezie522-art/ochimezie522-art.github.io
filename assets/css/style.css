@@ -2,16 +2,16 @@
 /* --- 1. Variables (Modern Tech Palette) --- */
 :root {
     /* This template uses a professional "Modern Tech" color scheme. */
-    --primary-color: #f6d365;   /* Midnight Blue */
-    --secondary-color: #d2a679; /* Slate Blue */
-    --accent-color: #c19a6b;    /* Vivid Sky Blue */
+    --primary-color: #1A2A4C;   /* Midnight Blue */
+    --secondary-color: #3D5A80; /* Slate Blue */
+    --accent-color: #29B6F6;    /* Vivid Sky Blue */
 
     /* --- Shared Variables (These usually don't need to change) --- */
     --light-bg-color: #F8F9FA;
     --white-color: #ffffff;
     --dark-text-color: #343A40;
     --light-text-color: #6c757d;
-    --card-bg-color: #fff8e7;
+    --card-bg-color: #ffffff;
     
     /* Fonts */
     --font-heading: 'Playfair Display', serif;
